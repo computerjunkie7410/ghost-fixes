@@ -1,5 +1,7 @@
 # Ghost Fixes
 
+![Ghost Fixes logo](GhostFixes.png)
+
 Find and remove objects left behind by vanilla game play.  Works automatically on game load.
 
 ## Objects supported:
